@@ -1,0 +1,4 @@
+_privado/
+.claude/
+.playwright-mcp/
+node_modules/

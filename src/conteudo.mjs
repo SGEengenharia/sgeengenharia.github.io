@@ -1,0 +1,129 @@
+// Todo o texto do site, em português (pt) e inglês (en). Para mudar um texto, mude aqui e rode: node build.mjs
+// Nomes de cliente não entram neste arquivo: o repositório é público.
+export const site = {
+  url: 'https://sgeengenharia.com',
+  email: 'contato@sgeengenharia.com',
+  fones: [
+    { pais: { pt: 'Brasil', en: 'Brazil' }, tel: '+5511991355251', ver: '+55 11 99135-5251' },
+    { pais: { pt: 'Portugal', en: 'Portugal' }, tel: '+351928155392', ver: '+351 928 155 392' },
+  ],
+  razao: 'SGE Solução Gestão Engenharia Ltda', cnpj: '02.078.331/0001-70',
+};
+
+export const ui = {
+  pt: {
+    menu: ['Início', 'Serviços', 'Obras', 'Sobre', 'Contato'], outro: 'English', pular: 'Pular para o conteúdo', abrirMenu: 'Menu',
+    verObras: 'Ver as obras', falar: 'Falar com a SGE', todas: 'Ver todas as obras', servicosLink: 'Ver os serviços em detalhe',
+    local: 'Local', periodo: 'Período', tipo: 'Tipo', papel: 'Atuação', situacao: 'A situação', feito: 'O trabalho', proxima: 'Próxima obra',
+    filtros: { todas: 'Todas', ind: 'Industrial e comercial', infra: 'Infraestrutura', patr: 'Patrimônio histórico' },
+    ilustracao: 'Desenho ilustrativo, sem escala.', paises: 'Brasil e Portugal', ligar: 'Ligar', whats: 'WhatsApp', zap: 'Olá! Vi o site da SGE e gostaria de falar sobre uma obra.',
+    e404: ['Página não encontrada', 'O endereço mudou ou foi digitado errado.', 'Voltar ao início'],
+  },
+  en: {
+    menu: ['Home', 'Services', 'Projects', 'About', 'Contact'], outro: 'Português', pular: 'Skip to content', abrirMenu: 'Menu',
+    verObras: 'See our projects', falar: 'Talk to SGE', todas: 'See all projects', servicosLink: 'See services in detail',
+    local: 'Location', periodo: 'Period', tipo: 'Type', papel: 'Role', situacao: 'The situation', feito: 'The work', proxima: 'Next project',
+    filtros: { todas: 'All', ind: 'Industrial and commercial', infra: 'Infrastructure', patr: 'Heritage' },
+    ilustracao: 'Illustration, not to scale.', paises: 'Brazil and Portugal', ligar: 'Call', whats: 'WhatsApp', zap: 'Hello! I saw the SGE website and would like to talk about a project.',
+    e404: ['Page not found', 'The address has changed or was mistyped.', 'Back to home'],
+  },
+};
+
+export const inicio = {
+  pt: {
+    titulo: 'SGE Engenharia: fundações, contenções e túneis', desc: 'Projeto geotécnico, acompanhamento de obra e laudos de fundações, contenções e túneis no Brasil e em Portugal. Experiência desde 1981.',
+    h1: 'Fundações, contenções e túneis, com experiência desde 1981',
+    lead: 'A SGE projeta, acompanha e avalia obras geotécnicas para indústrias, construtoras e escritórios de arquitetura no Brasil e em Portugal.',
+    chaoT: 'O trabalho começa abaixo do piso', obrasT: 'Obras', contatoT: 'Tem uma obra para discutir?',
+    contatoP: 'Mande a sondagem, o projeto ou uma foto do problema. Quem responde é um engenheiro.',
+  },
+  en: {
+    titulo: 'SGE Engenharia: foundations, retaining walls and tunnels', desc: 'Geotechnical design, site supervision and technical reports for foundations, retaining structures and tunnels in Brazil and Portugal. Experience since 1981.',
+    h1: 'Foundations, retaining walls and tunnels, with experience since 1981',
+    lead: 'SGE designs, supervises and assesses geotechnical works for industry, contractors and architects in Brazil and Portugal.',
+    chaoT: 'Our work starts below the floor slab', obrasT: 'Projects', contatoT: 'Have a project to discuss?',
+    contatoP: 'Send us the borehole logs, the drawings or a photo of the problem. An engineer will answer.',
+  },
+};
+
+export const chao = {
+  pt: [['Fundações', 'Escolha e dimensionamento de estacas, reforço de fundação existente e prova de carga.'], ['Contenções', 'Cortinas atirantadas, muros de arrimo e estabilização de taludes.'], ['Túneis', 'Escavação em área urbana, com análise do maciço e do suporte a cada avanço.'], ['Tratamento de solo', 'Injeções e colunas para firmar terreno fraco sob estruturas novas ou em uso.']],
+  en: [['Foundations', 'Pile selection and design, underpinning of existing foundations and load testing.'], ['Retaining walls', 'Anchored walls, conventional retaining walls and slope stabilisation.'], ['Tunnels', 'Excavation in urban areas, with ground and support checked at each advance.'], ['Ground treatment', 'Grouting and columns to firm up weak soil under new or occupied structures.']],
+};
+
+export const servicos = {
+  pt: {
+    titulo: 'Serviços', desc: 'Projeto geotécnico, gestão e fiscalização de obra, laudos e consultoria em fundações, contenções, túneis e tratamento de solo.',
+    h1: 'Serviços', lead: 'A SGE pode entrar no projeto, durante a obra ou quando a estrutura já existe e apresentou um problema.',
+    grupos: [
+      ['Projetos', 'Antes da obra', ['Fundações e reforço de fundações', 'Muros de arrimo e cortinas atirantadas', 'Estabilização de taludes', 'Escavações e túneis em área urbana', 'Fundações de pontes, viadutos e parques eólicos']],
+      ['Gestão e fiscalização', 'Durante a obra', ['Conferência do projeto e das sondagens antes do início', 'Visitas técnicas com relatório', 'Acompanhamento do método de execução', 'Leitura e avaliação da instrumentação', 'Solução para imprevisto de campo', 'Treinamento de equipes de túnel e geotecnia']],
+      ['Laudos e consultoria', 'Com a estrutura pronta', ['Laudo de segurança de estruturas, fundações e contenções', 'Inspeção de cortinas atirantadas: corrosão dos tirantes e estado da drenagem', 'Prova de carga estática em fundações', 'Parecer sobre tratamento de solo']],
+    ],
+  },
+  en: {
+    titulo: 'Services', desc: 'Geotechnical design, site management and supervision, technical reports and consulting for foundations, retaining structures, tunnels and ground treatment.',
+    h1: 'Services', lead: 'SGE can join at the design stage, during construction, or when an existing structure has developed a problem.',
+    grupos: [
+      ['Design', 'Before construction', ['Foundations and underpinning', 'Retaining walls and anchored walls', 'Slope stabilisation', 'Excavations and tunnels in urban areas', 'Foundations for bridges, viaducts and wind farms']],
+      ['Management and supervision', 'During construction', ['Review of design and borehole data before work starts', 'Site visits with written reports', 'Monitoring of construction methods', 'Reading and assessment of instrumentation', 'Solutions for unforeseen site conditions', 'Training for tunnelling and geotechnical crews']],
+      ['Reports and consulting', 'Once the structure is built', ['Safety reports on structures, foundations and retaining walls', 'Inspection of anchored walls: anchor corrosion and drainage condition', 'Static load tests on foundations', 'Technical opinions on ground treatment']],
+    ],
+  },
+};
+
+export const sobre = {
+  pt: {
+    titulo: 'Sobre', desc: 'Empresa de engenharia geotécnica com sede em São Paulo e atuação no Brasil e em Portugal.', h1: 'Sobre a SGE',
+    p: ['SGE quer dizer Solução Gestão Engenharia. A empresa trabalha com geotecnia: fundações, contenções, túneis e tratamento de solo.', 'O responsável técnico formou-se em Engenharia Civil em 1981 e fez pós-graduação em Escavações Subterrâneas em 2017. Parte das obras deste site é anterior à SGE e está identificada na ficha de cada uma.'],
+    linhaT: 'Mais de quatro décadas em obra', linhaN: 'Experiência do responsável técnico, antes e depois da SGE.',
+    linha: [['Anos 1980', 'Escavações subterrâneas do metrô do Rio de Janeiro. Reforço de fundação de 12 prédios em Santos.'], ['1982 a 2004', 'Contenção de encostas e tratamento de fundação em barragens, túneis de rodovia na Serra do Mar e metrô de São Paulo.'], ['2007 a 2009', 'Ponte de 336 metros para uma siderúrgica no Rio de Janeiro e obras no porto de Santos.'], ['2012 a 2014', 'Fundações de parques eólicos na Bahia.'], ['Hoje', 'Consultoria da SGE em mineração, saneamento, portos e edifícios.']],
+    foraT: 'Fora do Brasil', fora: 'A SGE atende em Portugal. A experiência internacional do responsável técnico inclui a implantação de um projeto de 16 pontes em Angola e acompanhamento técnico na Argentina.',
+  },
+  en: {
+    titulo: 'About', desc: 'Geotechnical engineering company based in São Paulo, working in Brazil and Portugal.', h1: 'About SGE',
+    p: ['SGE stands for Solução Gestão Engenharia (Solution, Management, Engineering). The company works in geotechnics: foundations, retaining structures, tunnels and ground treatment.', 'Our technical lead graduated in Civil Engineering in 1981 and completed postgraduate studies in Underground Excavation in 2017. Some projects on this site predate SGE, and each one says so.'],
+    linhaT: 'More than four decades on site', linhaN: 'Experience of our technical lead, before and with SGE.',
+    linha: [['1980s', 'Underground excavation for the Rio de Janeiro metro. Underpinning of 12 buildings in Santos.'], ['1982 to 2004', 'Slope retention and foundation treatment at dams, highway tunnels in the Serra do Mar range and the São Paulo metro.'], ['2007 to 2009', 'A 336-metre bridge for a steel mill in Rio de Janeiro and works at the port of Santos.'], ['2012 to 2014', 'Wind farm foundations in Bahia, Brazil.'], ['Today', 'SGE consulting in mining, sanitation, ports and buildings.']],
+    foraT: 'Outside Brazil', fora: 'SGE serves clients in Portugal. Our technical lead’s international experience includes the start-up of a 16-bridge project in Angola and technical supervision in Argentina.',
+  },
+};
+
+export const contato = {
+  pt: { titulo: 'Contato', desc: 'E-mail, telefone e WhatsApp da SGE Engenharia no Brasil e em Portugal.', h1: 'Contato', lead: 'Para pedir um orçamento, conte onde fica a obra, em que fase está e o que precisa ser resolvido. Sondagens e projetos ajudam a responder mais rápido.', email: 'E-mail' },
+  en: { titulo: 'Contact', desc: 'Email, phone and WhatsApp for SGE Engenharia in Brazil and Portugal.', h1: 'Contact', lead: 'To request a quote, tell us where the project is, what stage it has reached and what needs solving. Borehole logs and drawings help us answer faster.', email: 'Email' },
+};
+export const obrasPag = {
+  pt: { titulo: 'Obras', desc: 'Obras de contenção, fundação, túnel e tratamento de solo com participação da SGE Engenharia.', h1: 'Obras', lead: 'Os nomes dos clientes foram omitidos.' },
+  en: { titulo: 'Projects', desc: 'Retaining wall, foundation, tunnel and ground treatment projects involving SGE Engenharia.', h1: 'Projects', lead: 'Client names have been withheld.' },
+};
+
+const consultoria = { pt: 'Consultoria geotécnica', en: 'Geotechnical consulting' };
+export const obras = [
+  { grupo: 'ind', slug: { pt: 'contencoes-em-mina', en: 'mine-retaining-walls' }, fotos: ['mina-1', 'mina-2'], periodo: '2023–2025', local: { pt: 'Pará, Brasil', en: 'Pará, Brazil' }, papel: consultoria,
+    tipo: { pt: 'Mineração', en: 'Mining' },
+    pt: { t: 'Contenções em área de mineração', r: 'Consultoria sobre sete cortinas atirantadas em cortes verticais.', s: 'A implantação de um transportador de minério exigiu cortes verticais em taludes naturais. Sete cortinas atirantadas seguram o terreno.', f: 'A SGE fez visitas técnicas à mina, analisou inspeções e ensaios de tirantes e entregou relatórios à equipe de engenharia.', alt: ['Cortina de concreto projetado com tirantes na base de um talude com vegetação', 'Placa e barra de um tirante sobre concreto projetado'] },
+    en: { t: 'Retaining walls at a mining site', r: 'Consulting on seven anchored walls in vertical cuts.', s: 'Installing an ore conveyor required vertical cuts in natural slopes. Seven anchored walls hold the ground back.', f: 'SGE visited the mine, analysed inspections and anchor tests, and reported to the engineering team.', alt: ['Sprayed-concrete anchored wall at the foot of a green slope', 'Plate and bar of a ground anchor on sprayed concrete'] } },
+  { grupo: 'ind', slug: { pt: 'ponte-de-siderurgica', en: 'steel-mill-bridge' }, fotos: ['ponte-1', 'ponte-3', 'ponte-2', 'ponte-4'], periodo: '2007–2009', local: { pt: 'Rio de Janeiro, RJ', en: 'Rio de Janeiro, Brazil' },
+    papel: { pt: 'Direção e execução pelo responsável técnico, antes da SGE', en: 'Directed and built by our technical lead, before SGE' }, tipo: { pt: 'Indústria siderúrgica', en: 'Steel industry' },
+    pt: { t: 'Ponte de 336 metros para uma siderúrgica', r: 'Estacas cravadas dentro do rio e vigas pré-moldadas no canteiro.', s: 'O acesso à siderúrgica pedia uma ponte de 336 metros de comprimento e 20,30 metros de largura, com fundação dentro do leito do rio.', f: 'As estacas de concreto e as tubadas metálicas foram cravadas a partir de balsas. As vigas saíam de um pátio de pré-moldados montado no próprio canteiro e eram lançadas em vãos de 32 metros.', alt: ['Bate-estacas sobre balsa cravando estacas no rio', 'Vista aérea da ponte sobre o rio', 'Vigas da ponte apoiadas em pilar dentro do rio', 'Treliça de lançamento de vigas no canteiro'] },
+    en: { t: 'A 336-metre bridge for a steel mill', r: 'Piles driven in the river and beams precast on site.', s: 'Access to the steel mill called for a bridge 336 metres long and 20.3 metres wide, with foundations in the river bed.', f: 'Concrete piles and steel tubular piles were driven from barges. The beams came from a precasting yard set up on site and were launched over 32-metre spans.', alt: ['Pile-driving rig on a barge in the river', 'Aerial view of the bridge across the river', 'Bridge beams resting on a pier in the river', 'Beam-launching truss at the site'] } },
+  { grupo: 'ind', slug: { pt: 'cais-em-santos', en: 'santos-quay' }, desenho: 'cais', periodo: '2024', local: { pt: 'Santos, SP', en: 'Santos, Brazil' }, papel: consultoria, tipo: { pt: 'Terminal portuário', en: 'Port terminal' },
+    pt: { t: 'Fundação de cais em terminal portuário', r: 'Consultoria na reabilitação da fundação de um cais.', s: 'Um cais em Santos precisava de novas estacas para reabilitar a fundação.', f: 'A SGE analisou o projeto, conferiu os dados das sondagens e acompanhou a metodologia de execução das estacas.', alt: ['Corte ilustrativo de um cais apoiado em estacas'] },
+    en: { t: 'Quay foundation at a port terminal', r: 'Consulting on the rehabilitation of a quay foundation.', s: 'A quay in Santos needed new piles to rehabilitate its foundation.', f: 'SGE reviewed the design, checked the borehole data and followed the pile installation method.', alt: ['Illustrative section of a quay supported on piles'] } },
+  { grupo: 'ind', slug: { pt: 'contencao-em-complexo-empresarial', en: 'business-complex-retaining-wall' }, fotos: ['complexo-1', 'complexo-2', 'complexo-3'], periodo: '2021–2023', local: { pt: 'São Paulo, SP', en: 'São Paulo, Brazil' }, papel: consultoria, tipo: { pt: 'Edifício comercial', en: 'Commercial building' },
+    pt: { t: 'Contenção em complexo empresarial', r: 'Reforço de cortina atirantada ao lado de prédios em uso.', s: 'A cortina atirantada de um complexo empresarial precisou de reforço, com pouco espaço entre a parede e os prédios.', f: 'A SGE acompanhou a execução dos novos tirantes. Depois, estudou as estacas e a fundação de uma estrutura metálica prevista ao pé da contenção.', alt: ['Andaimes entre a contenção e o prédio', 'Armadura densa do reforço da parede', 'Andaimes e vigas no espaço estreito junto à parede'] },
+    en: { t: 'Retaining wall at a business complex', r: 'Strengthening an anchored wall beside occupied buildings.', s: 'The anchored wall of a business complex needed strengthening, with little room between the wall and the buildings.', f: 'SGE followed the installation of the new anchors. It then studied the piles and foundation of a steel structure planned at the foot of the wall.', alt: ['Scaffolding between the retaining wall and the building', 'Dense reinforcement for the strengthened wall', 'Scaffolding and beams in the narrow space beside the wall'] } },
+  { grupo: 'ind', slug: { pt: 'solo-sob-centro-de-tecnologia', en: 'data-centre-ground-treatment' }, desenho: 'injecao', periodo: '2024', local: { pt: 'São Paulo, Brasil', en: 'São Paulo state, Brazil' }, papel: consultoria, tipo: { pt: 'Centro de tecnologia', en: 'Technology centre' },
+    pt: { t: 'Tratamento de solo sob centro de tecnologia', r: 'Injeções para consolidar o reaterro de uma galeria.', s: 'O reaterro de uma galeria subterrânea, sob um prédio de tecnologia, precisava ser consolidado.', f: 'A SGE analisou o projeto de injeções e as investigações do terreno e fez visitas durante o serviço.', alt: ['Corte ilustrativo de injeções de solo sob um prédio'] },
+    en: { t: 'Ground treatment under a technology centre', r: 'Grouting to consolidate the backfill around a gallery.', s: 'The backfill of an underground gallery beneath a technology building had to be consolidated.', f: 'SGE reviewed the grouting design and ground investigations and visited the site during the work.', alt: ['Illustrative section of ground injections under a building'] } },
+  { grupo: 'infra', slug: { pt: 'tunel-coletor-de-esgoto', en: 'sewer-tunnel' }, fotos: ['tunel-1', 'tunel-2'], periodo: '2025–2026', local: { pt: 'Grande São Paulo, SP', en: 'Greater São Paulo, Brazil' }, papel: consultoria, tipo: { pt: 'Saneamento', en: 'Sanitation' },
+    pt: { t: 'Túnel coletor de esgoto', r: 'Escavação pelo método NATM em área urbana.', s: 'O coletor atravessa a região em trechos de túnel ligados por poços. A escavação segue o NATM, método em que o terreno é estabilizado aos poucos, a cada avanço.', f: 'A SGE preparou a descrição dos procedimentos de escavação e das condições de segurança, e acompanha a execução dos trechos.', alt: ['Interior do túnel com revestimento de concreto projetado', 'Frente de escavação com tela de aço no piso'] },
+    en: { t: 'Sewer tunnel', r: 'NATM excavation in an urban area.', s: 'The sewer crosses the region in tunnel sections linked by shafts. Excavation follows NATM, a method that stabilises the ground step by step with each advance.', f: 'SGE prepared the description of excavation procedures and safety conditions, and is following construction of the sections.', alt: ['Tunnel interior lined with sprayed concrete', 'Excavation face with steel mesh on the floor'] } },
+  { grupo: 'infra', slug: { pt: 'fundacao-de-estacao', en: 'railway-station-foundation' }, fotos: ['estacao-1', 'estacao-2', 'estacao-3'], periodo: '2025', local: { pt: 'São Paulo, SP', en: 'São Paulo, Brazil' }, papel: consultoria, tipo: { pt: 'Transporte ferroviário', en: 'Railway' },
+    pt: { t: 'Fundação em estação de trem', r: 'Acompanhamento das estacas ao lado da linha férrea.', s: 'A obra em uma estação de trem exigiu estacas novas ao lado da linha.', f: 'A SGE avaliou o projeto e as sondagens, visitou a obra e acompanhou a execução da fundação. Os ensaios de integridade verificaram o concreto das estacas.', alt: ['Quatro estacas prontas no fundo da escavação', 'Cabeça de estaca com barras de aço', 'Técnico faz ensaio de integridade em uma estaca'] },
+    en: { t: 'Railway station foundation', r: 'Following pile installation beside the railway line.', s: 'Work at a railway station called for new piles beside the line.', f: 'SGE assessed the design and borehole data, visited the site and followed the foundation work. Integrity tests checked the concrete in the piles.', alt: ['Four finished piles at the bottom of the excavation', 'Pile head with steel bars', 'Technician running an integrity test on a pile'] } },
+  { grupo: 'patr', slug: { pt: 'escavacao-em-edificio-historico', en: 'heritage-building-excavation' }, fotos: ['historico-1', 'historico-2'], periodo: '2020–2022', local: { pt: 'São Paulo, SP', en: 'São Paulo, Brazil' }, papel: { pt: 'Acompanhamento técnico de obra', en: 'Technical site supervision' }, tipo: { pt: 'Patrimônio histórico', en: 'Heritage' },
+    pt: { t: 'Escavação junto a edifício histórico', r: 'Novo subsolo de 6.845 m² em argila que perde resistência com água.', s: 'A ampliação de um edifício histórico pôs 6.845 m² abaixo do nível da rua. O terreno é de argila porosa, que pode ceder de repente quando encharca.', f: 'A SGE acompanhou a escavação e as contenções atirantadas ao redor da obra, com relatórios por etapa.', alt: ['Parede de contenção em execução na escavação', 'Cabeça de tirante embutida no concreto'] },
+    en: { t: 'Excavation beside a heritage building', r: 'A new 6,845 m² basement in clay that weakens when wet.', s: 'The extension of a heritage building placed 6,845 m² below street level. The ground is porous clay, which can collapse suddenly when soaked.', f: 'SGE followed the excavation and the anchored walls around it, with reports at each stage.', alt: ['Retaining wall under construction in the excavation', 'Anchor head set into the concrete'] } },
+];
