@@ -56,7 +56,7 @@ export const servicos = {
     titulo: 'Serviços', desc: 'Projeto geotécnico, gestão e fiscalização de obra, laudos e consultoria em fundações, contenções, túneis e tratamento de solo.',
     h1: 'Serviços', lead: 'A SGE pode entrar no projeto, durante a obra ou quando a estrutura já existe e apresentou um problema.',
     grupos: [
-      ['Projetos', 'Antes da obra', ['Fundações e reforço de fundações', 'Muros de arrimo e cortinas atirantadas', 'Estabilização de taludes', 'Escavações e túneis em área urbana', 'Tratamento de solos', 'Fundações de pontes, viadutos e parques eólicos']],
+      ['Projetos', 'Antes da obra', ['Fundações e reforço de fundações', 'Muros de arrimo e cortinas atirantadas', 'Estabilização de taludes', 'Escavações e túneis em área urbana', 'Tratamento de solos']],
       ['Gestão e fiscalização', 'Durante a obra', ['Conferência do projeto e das sondagens antes do início', 'Visitas técnicas com relatório', 'Acompanhamento do método de execução', 'Leitura e avaliação da instrumentação', 'Solução para imprevisto de campo', 'Treinamento de equipes de túnel e geotecnia']],
       ['Laudos e consultoria', 'Com a estrutura pronta', ['Laudo de segurança de estruturas, fundações e contenções', 'Inspeção de cortinas atirantadas: corrosão dos tirantes e estado da drenagem', 'Prova de carga estática em fundações', 'Parecer sobre tratamento de solo']],
     ],
@@ -65,7 +65,7 @@ export const servicos = {
     titulo: 'Services', desc: 'Geotechnical design, site management and supervision, technical reports and consulting for foundations, retaining structures, tunnels and ground treatment.',
     h1: 'Services', lead: 'SGE can join at the design stage, during construction, or when an existing structure has developed a problem.',
     grupos: [
-      ['Design', 'Before construction', ['Foundations and underpinning', 'Retaining walls and anchored walls', 'Slope stabilisation', 'Excavations and tunnels in urban areas', 'Ground treatment', 'Foundations for bridges, viaducts and wind farms']],
+      ['Design', 'Before construction', ['Foundations and underpinning', 'Retaining walls and anchored walls', 'Slope stabilisation', 'Excavations and tunnels in urban areas', 'Ground treatment']],
       ['Management and supervision', 'During construction', ['Review of design and borehole data before work starts', 'Site visits with written reports', 'Monitoring of construction methods', 'Reading and assessment of instrumentation', 'Solutions for unforeseen site conditions', 'Training for tunnelling and geotechnical crews']],
       ['Reports and consulting', 'Once the structure is built', ['Safety reports on structures, foundations and retaining walls', 'Inspection of anchored walls: anchor corrosion and drainage condition', 'Static load tests on foundations', 'Technical opinions on ground treatment']],
     ],
