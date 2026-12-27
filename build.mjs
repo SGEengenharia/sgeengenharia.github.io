@@ -34,7 +34,7 @@ function pagina(chave, l, titulo, desc, corpo, extra = '') {
 <a class="pular" href="#conteudo">${t.pular}</a>
 <header class="topo"><a class="marca" href="${link('inicio')}"><picture><source media="(max-width:500px)" srcset="${r}img/simbolo.svg" width="96" height="60"><img src="${r}img/logo.svg" alt="SGE Engenharia" width="260" height="43"></picture></a><button class="abre-menu" aria-expanded="false" aria-controls="menu">${t.abrirMenu}</button><nav id="menu">${menu}</nav><div class="idioma">${troca('pt')}${troca('en')}</div></header>
 <main id="conteudo">${corpo(r, link, t)}</main>
-<footer class="rodape"><div class="miolo"><img src="${r}img/logo-branca.svg" alt="" width="240" height="40"><p>${S.razao}<br>CNPJ ${S.cnpj}<br>${t.paises}</p><p><a href="mailto:${S.email}">${S.email}</a><br>${S.fones.map(f => `<a href="tel:${f.tel}">${f.ver}</a>`).join('<br>')}<br><a href="${S.linkedin}">LinkedIn</a></p></div></footer>
+<footer class="rodape"><div class="miolo"><img src="${r}img/logo-branca.svg" alt="" width="240" height="40"><p>${S.razao}<br>CNPJ ${S.cnpj}<br>${t.paises}</p><p><a href="mailto:${S.email}">${S.email}</a><br>${S.fones.map(f => `<a href="tel:${f.tel}">${f.ver}</a>`).join('<br>')}<br><a href="${S.linkedin}">LinkedIn</a><br><a href="${S.instagram}">Instagram</a></p></div></footer>
 <script src="${r}site.js?${versao}" defer></script></body></html>`;
   const arq = OUT + rota + 'index.html'; mkdirSync(dirname(arq), { recursive: true }); writeFileSync(arq, html);
 }
@@ -45,7 +45,7 @@ const chamada = (l, link, t) => `<section class="faixa escuro"><div class="miolo
 
 for (const l of L) {
   const I = C.inicio[l], V = C.servicos[l], B = C.sobre[l], K = C.contato[l], O = C.obrasPag[l];
-  const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'SGE Engenharia', legalName: S.razao, url: S.url, logo: S.url + '/img/favicon.png', image: S.url + '/img/social.jpg', email: S.email, telephone: S.fones.map(f => f.tel), areaServed: ['BR', 'PT'], description: I.desc })}</script>`;
+  const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'SGE Engenharia', legalName: S.razao, url: S.url, logo: S.url + '/img/favicon.png', image: S.url + '/img/social.jpg', email: S.email, telephone: S.fones.map(f => f.tel), sameAs: [S.linkedin, S.instagram], areaServed: ['BR', 'PT'], description: I.desc })}</script>`;
   pagina('inicio', l, I.titulo, I.desc, (r, link, t) => `<section class="heroi escuro"><div><h1>${I.h1}</h1><p>${I.lead}</p><span class="acoes"><a class="botao" href="${link('obras')}">${t.verObras}</a><a class="botao vaza" href="${link('contato')}">${t.falar}</a></span></div>${foto(r, 'capa-1', I.heroiAlt, '', '(max-width:760px) 100vw, 62vw', true)}</section>
 <section class="chao"><h2><span>${I.chaoT}</span></h2><div class="fatias">${C.chao[l].map(([a, b], i) => `<article>${fatia(i)}<div class="txt"><h3>${a}</h3><p>${b}</p></div></article>`).join('')}</div></section>
 <section class="faixa"><div class="miolo"><div class="linha-titulo"><h2>${I.obrasT}</h2><a href="${link('obras')}">${t.todas}</a></div><div class="grade">${[0, 1, 3, 8].map(i => cartao(C.obras[i], i, l, r)).join('')}</div></div></section>${chamada(l, link, t)}`, ld);
