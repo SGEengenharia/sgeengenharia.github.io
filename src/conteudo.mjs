@@ -86,7 +86,7 @@ export const sobre = {
       ['Laudos e perícia', 'historico-2', 'Cabeça de tirante embutida no concreto', ['A SGE inspeciona cortinas atirantadas, avalia a segurança de fundações e contenções e emite parecer sobre tratamento de solo.', 'A formação em perícia judicial ajuda a escrever laudos que mostram o que foi visto, o que foi medido e como se chegou à conclusão.']],
     ],
     modoT: 'Como a SGE acompanha uma obra', modo: ['Antes de começar, a SGE confere o projeto e as sondagens. Com a obra em andamento, compara o que está sendo feito com o projeto, com as normas e com o solo que apareceu na escavação.', 'Se o terreno for diferente do previsto, o método é revisto. Cada visita técnica gera um relatório.'],
-    formT: 'Formação técnica', form: [['1981', 'Engenharia Civil'], ['2017', 'Pós-graduação em Escavações Subterrâneas'], ['2020', 'Formação em Perícia Judicial'], ['2024', 'Pós-graduação em Fundações e Geotecnia em Áreas Urbanas']],
+    formT: 'Formação técnica', form: [['1981', 'Engenharia Civil'], ['2017', 'Pós-graduação em Escavações Subterrâneas'], ['2020', 'Formação em Perícia Judicial'], ['2024', 'Pós-graduação em Fundações e Geotecnia em Áreas Urbanas']], abms: 'A SGE participa da ABMS, a Associação Brasileira de Mecânica dos Solos e Engenharia Geotécnica, por meio de sua direção técnica.',
     foraT: 'Fora do Brasil', fora: 'A SGE atende em Portugal. A experiência internacional inclui a implantação de obras na estrada entre N’Zeto e Soyo, em Angola, e o acompanhamento técnico de contenções na Argentina.',
   },
   en: {
@@ -102,7 +102,7 @@ export const sobre = {
       ['Reports and expert opinions', 'historico-2', 'Anchor head set into the concrete', ['SGE inspects anchored walls, assesses the safety of foundations and retaining structures, and gives technical opinions on ground treatment.', 'Training in forensic engineering for the courts helps in writing reports that show what was seen, what was measured and how the conclusion was reached.']],
     ],
     modoT: 'How SGE follows a project', modo: ['Before work starts, SGE checks the design and the borehole logs. During construction, it compares the work with the design, the standards and the soil actually found in the excavation.', 'If the ground differs from what was expected, the method is reviewed. Every technical visit produces a report.'],
-    formT: 'Technical training', form: [['1981', 'Civil Engineering'], ['2017', 'Postgraduate studies in Underground Excavation'], ['2020', 'Training as a court-appointed expert'], ['2024', 'Postgraduate studies in Foundations and Geotechnics in Urban Areas']],
+    formT: 'Technical training', form: [['1981', 'Civil Engineering'], ['2017', 'Postgraduate studies in Underground Excavation'], ['2020', 'Training as a court-appointed expert'], ['2024', 'Postgraduate studies in Foundations and Geotechnics in Urban Areas']], abms: 'SGE takes part in ABMS, the Brazilian Association for Soil Mechanics and Geotechnical Engineering, through its technical management.',
     foraT: 'Outside Brazil', fora: 'SGE serves clients in Portugal. Its international experience includes the start-up of works on the road between N’Zeto and Soyo, in Angola, and technical supervision of retaining works in Argentina.',
   },
 };
