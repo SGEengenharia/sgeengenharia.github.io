@@ -34,7 +34,7 @@ function pagina(chave, l, titulo, desc, corpo, extra = '') {
 <a class="pular" href="#conteudo">${t.pular}</a>
 <header class="topo"><a class="marca" href="${link('inicio')}"><picture><source media="(max-width:500px)" srcset="${r}img/simbolo.svg" width="96" height="60"><img src="${r}img/logo.svg" alt="SGE Engenharia" width="260" height="43"></picture></a><button class="abre-menu" aria-expanded="false" aria-controls="menu">${t.abrirMenu}</button><nav id="menu">${menu}</nav><div class="idioma">${troca('pt')}${troca('en')}</div></header>
 <main id="conteudo">${corpo(r, link, t)}</main>
-<footer class="rodape"><div class="miolo"><img src="${r}img/logo-branca.svg" alt="" width="240" height="40"><p>${S.razao}<br>CNPJ ${S.cnpj}<br>${t.paises}</p><p><a href="mailto:${S.email}">${S.email}</a><br>${S.fones.map(f => `<a href="tel:${f.tel}">${f.ver}</a>`).join('<br>')}</p></div></footer>
+<footer class="rodape"><div class="miolo"><img src="${r}img/logo-branca.svg" alt="" width="240" height="40"><p>${S.razao}<br>CNPJ ${S.cnpj}<br>${t.paises}</p><p><a href="mailto:${S.email}">${S.email}</a><br>${S.fones.map(f => `<a href="tel:${f.tel}">${f.ver}</a>`).join('<br>')}<br><a href="${S.linkedin}">LinkedIn</a></p></div></footer>
 <script src="${r}site.js?${versao}" defer></script></body></html>`;
   const arq = OUT + rota + 'index.html'; mkdirSync(dirname(arq), { recursive: true }); writeFileSync(arq, html);
 }

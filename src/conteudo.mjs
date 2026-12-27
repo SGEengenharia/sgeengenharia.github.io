@@ -7,7 +7,7 @@ export const site = {
     { pais: { pt: 'Brasil', en: 'Brazil' }, tel: '+5511991355251', ver: '+55 11 99135-5251' },
     { pais: { pt: 'Portugal', en: 'Portugal' }, tel: '+351928155392', ver: '+351 928 155 392' },
   ],
-  razao: 'SGE Solução Gestão Engenharia Ltda', cnpj: '02.078.331/0001-70',
+  razao: 'SGE Solução Gestão Engenharia Ltda', cnpj: '02.078.331/0001-70', linkedin: 'https://www.linkedin.com/company/sgeengenharia',
 };
 
 export const ui = {
